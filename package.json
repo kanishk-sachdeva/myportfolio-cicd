@@ -11,6 +11,51 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "node-forge": "^1.4.4",
+    "websocket-driver": "^0.8.3",
+    "brace-expansion@1.1.11": "^1.1.12",
+    "brace-expansion@2.0.1": "^2.1.0",
+    "cross-spawn": "^7.0.5",
+    "js-yaml@3.14.1": "^3.14.2",
+    "js-yaml@4.1.0": "^4.1.1",
+    "minimatch@3.1.2": "^3.1.3",
+    "minimatch@5.1.6": "^5.1.7",
+    "minimatch@9.0.4": "^9.0.5",
+    "minimatch": "^3.1.3",
+    "nanoid": "^3.3.15",
+    "sucrase": {
+      "minimatch": "^9.0.5",
+      "glob": "^7.2.3"
+    },
+    "express": {
+      "path-to-regexp": "^0.1.12"
+    },
+    "postcss": "^8.5.35",
+    "svgo": "^2.8.4",
+    "nth-check": "^2.0.1",
+    "serialize-javascript": "^7.0.5",
+    "underscore": "^1.13.8",
+    "webpack-dev-server": {
+      "webpack-dev-middleware": "^7.4.6"
+    },
+    "@babel/plugin-transform-modules-systemjs": "^7.27.1",
+    "body-parser": "^1.20.3",
+    "browserslist": "^4.24.5",
+    "compression": "^1.8.1",
+    "flatted": "^3.3.3",
+    "form-data": "^4.0.4",
+    "glob": "^10.5.0",
+    "http-proxy-middleware": "^2.0.9",
+    "launch-editor": "^2.10.0",
+    "picomatch": "^4.0.2",
+    "jsonpath": "^1.3.0",
+    "lodash": "^4.18.1",
+    "proxy-addr": "^2.0.8",
+    "rollup": "^2.79.2",
+    "shell-quote": "^1.8.3",
+    "ws": "^8.18.0"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
